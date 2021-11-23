@@ -1,0 +1,3 @@
+- Planning to build a static portfolio based on gatsby. [project-galena](https://github.com/GEPTON-INFOTECH/galena)
+- An apollo server to manage a few microservice apis, backed by mongodb database. [project-eagle](https://github.com/GEPTON-INFOTECH/eagle)
+- A customer flutter milk delivery app, needs better state management refactoring and UI improvements. [project-chinchilla](https://github.com/GEPTON-INFOTECH/chinchilla)
