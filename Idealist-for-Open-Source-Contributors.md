@@ -67,7 +67,7 @@ The students will be more likely selected if he/she:
 - Flutter
 
 **Mentor**
-- Aviral Asthana
+- Aviral Kumar
 - Swadhin Dviwedi
 
 **Level**
