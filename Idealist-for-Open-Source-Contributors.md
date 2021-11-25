@@ -13,7 +13,7 @@ The students will be more likely selected if he/she:
 ## Checklists
 - Choose an idea from the below list.
 - Do a self-introduction in our [discord](https://gepton.in/discord) server.
-- Read and abide to the Contributing Guidelines and Code of Conduct.
+- Read and abide to the [Contributing Guidelines](https://github.com/GEPTON-INFOTECH/.github/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/GEPTON-INFOTECH/.github/blob/main/CODE_OF_CONDUCT.md).
 - Read and abide to [winter of code](https://winterofcode.com) guidelines.
 - Get familiar with the code, technologies and idea.
 - If you have questions/queries, clear it out with mentors.
